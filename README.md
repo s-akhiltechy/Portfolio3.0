@@ -5,6 +5,10 @@ A minimalistic personal portfolio website to showcase my work, skills, and a lit
 
 This website includes an Introduction Page, About Me Section, Experience Section and a contact Section.
 
+## ZINE
+
+![Zine Preview](./assets/Portfolio 3.0.png)
+
 ## Preview
 
 ![Portfolio Preview](./assets/preview1.png)
