@@ -11,7 +11,7 @@ This website includes an Introduction Page, About Me Section, Experience Section
 
 ## Preview
 
-![Portfolio Preview](./assets/preview1.png)
+![Portfolio Preview](./assets/zine.png)
 
 ![About Section](./assets/preview2.png)
 
