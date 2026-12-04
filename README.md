@@ -7,11 +7,11 @@ This website includes an Introduction Page, About Me Section, Experience Section
 
 ## ZINE
 
-![Zine Preview](./assets/Portfolio 3.0.png)
+![Zine Preview](./assets/zine.png)
 
 ## Preview
 
-![Portfolio Preview](./assets/zine.png)
+![Portfolio Preview](./assets/preview1.png)
 
 ![About Section](./assets/preview2.png)
 
